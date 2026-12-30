@@ -1,178 +1,129 @@
 
-<div align="center">
+# Hi 👋, I'm Yashgiri Gauswami
 
-# Yashgiri Gauswami
+### Aspiring Flutter Developer | B.Tech IT Student
 
-### Aspiring Flutter Developer | B.Tech Information Technology
+I am an Information Technology student at RK University, passionate about building cross-platform mobile applications using Flutter and Dart.
 
-**Flutter • Dart • Riverpod • Java • DSA**
-
-Building cross-platform mobile applications with a focus on clean UI, state management, and practical problem-solving.
-
-<a href="https://www.linkedin.com/in/yashgiri-goswami-401738388">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/yashgoswami3251-wq">
-  <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=yashgirigauswami399@gmail.com" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Contact"/>
-</a>
-
-</div>
+- 🎓 Pursuing B.Tech IT at RK University
+- 📚 Diploma IT - Government Polytechnic Gandhinagar
+- 📱 Flutter & Dart Developer
+- 🌱 Currently learning REST APIs, Firebase and Authentication
+- 💼 Open to Flutter Developer Internships
 
 ---
 
-## About Me
+## 🛠️ Technical Skills
 
-I am an **Information Technology undergraduate at RK University**, currently focused on developing my skills in **Flutter and Dart**.
+**Mobile Development:** Flutter, Dart
 
-My primary interest is building responsive, user-friendly, and maintainable cross-platform mobile applications. I have practical experience with Flutter UI development and state management using **Riverpod and Provider**.
+**State Management:** Riverpod, Provider
 
-Alongside mobile development, I am strengthening my programming fundamentals and problem-solving skills through **Data Structures and Algorithms in Java**.
+**Database & Storage:** SQLite, Sqflite, SharedPreferences, MySQL
 
-I am continuously exploring new technologies, building projects, and working toward a career as a **Flutter Developer**.
+**API & Networking:** REST APIs, GET, POST, JSON, Postman
 
-- **Education:** B.Tech in Information Technology, RK University
-- **Primary Focus:** Flutter & Dart Development
-- **State Management:** Riverpod, Provider
-- **Currently Learning:** SQLite, SharedPreferences, REST APIs
-- **Problem Solving:** Java & Data Structures and Algorithms
-- **Career Interest:** Flutter Development Internships and Entry-Level Opportunities
+**Programming:** Java, Python, JavaScript, HTML, CSS
+
+**Tools:** Git, GitHub, Android Studio, VS Code
 
 ---
 
-## Technical Skills
+## 📂 My Projects
 
-### Mobile Application Development
+### 1. HireHub - Job Portal Application
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-State_Management-2563EB?style=flat-square)
-![Provider](https://img.shields.io/badge/Provider-State_Management-475569?style=flat-square)
+A multi-role Flutter job portal application.
 
-### Programming Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-### Web Technologies
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-
-### Databases & Storage
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
----
-
-## Featured Projects
-
-### HireHub — Job Portal Mobile Application
-
-**Flutter | Dart | Riverpod**
-
-A multi-role job portal application designed to simplify job discovery and application management.
-
-**Key Features**
-- User registration and authentication interfaces
-- Job search and category filtering
-- Job details and application screens
+- Job Seeker, Employer and Admin panels
+- Job search and filtering
 - Saved jobs and application tracking
 - Profile management
-- Job Seeker, Employee, and Admin panels
 
-### Flutter Task Manager
+**Tech Stack:** Flutter, Dart, Riverpod, Provider
 
-**Flutter | Dart | Riverpod**
+[View Repository](https://github.com/yashgoswami3251-wq/HireHub)
 
-A task management practice application focused on implementing state management and CRUD operations.
+### 2. Nishkalank Mahadev Temple App
 
-**Key Features**
-- Create and manage tasks
-- Update and delete tasks
+A mobile application designed to provide temple-related information.
+
+- Temple history
+- Darshan timetable
+- Photo gallery
+- Pandit contact
+- Puja booking features in development
+
+**Tech Stack:** Flutter, Dart
+
+### 3. Flutter Task Manager
+
+A task management application focused on CRUD operations.
+
+- Create, update and delete tasks
 - Track task completion
-- Manage application state using Riverpod
-- Practice reactive UI development
+- Reactive state management
+
+**Tech Stack:** Flutter, Dart, Riverpod
+
+### 4. RecipeRadar - Recipe Finder App
+
+A Flutter project focused on recipe discovery using a public API.
+
+**Tech Stack:** Flutter, Dart, REST API
+
+### 5. Personal Portfolio Website
+
+My personal portfolio showcasing my education, technical skills and projects.
+
+[Visit Portfolio](https://yashgiri-portfolio.netlify.app/)
+
+### Explore All My Projects
+
+[View All GitHub Repositories](https://github.com/yashgoswami3251-wq?tab=repositories)
 
 ---
 
-## Current Development Focus
+## 📊 GitHub Statistics
 
-I am currently working on strengthening the following areas:
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yashgoswami3251-wq&show_icons=true&theme=github_dark)
 
-| Area | Focus |
-|------|-------|
-| Flutter | Responsive UI and reusable widgets |
-| Riverpod | Advanced state management patterns |
-| SQLite | Local database and CRUD operations |
-| SharedPreferences | Persistent application settings |
-| REST APIs | Fetching and managing remote data |
-| Java DSA | Problem-solving and coding interviews |
+## 💻 Most Used Languages
 
----
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yashgoswami3251-wq&layout=compact&theme=github_dark)
 
-## GitHub Activity
+## 🔥 GitHub Contribution Streak
 
-<div align="center">
+![GitHub Streak](https://streak-stats.demolab.com/?user=yashgoswami3251-wq&theme=github-dark-blue)
 
-<img src="https://github-readme-stats.vercel.app/api?username=yashgoswami3251-wq&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" height="165"/>
+## 📈 Contribution Activity
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashgoswami3251-wq&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" height="165"/>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=yashgoswami3251-wq&theme=github-compact)
 
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=yashgoswami3251-wq&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
-### Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashgoswami3251-wq&theme=github-compact&hide_border=true" alt="GitHub Contribution Activity"/>
+[View My GitHub Contributions](https://github.com/yashgoswami3251-wq#year-list-container)
 
 ---
 
-## Professional Development
+## 🌱 Currently Learning
 
-My current priorities include:
-
-1. Building complete Flutter applications with clean architecture.
-2. Strengthening Riverpod and Provider state management.
-3. Implementing local storage and API integration.
-4. Improving Java DSA and problem-solving skills.
-5. Preparing for Flutter Developer internship and entry-level opportunities.
-
----
-
-## Connect With Me
-
-I am interested in connecting with developers, learning from the community, and collaborating on meaningful mobile application projects.
-
-**LinkedIn:** [Yashgiri Gauswami](https://www.linkedin.com/in/yashgiri-goswami-401738388)
-
-**GitHub:** [yashgoswami3251-wq](https://github.com/yashgoswami3251-wq)
-
-**Email:** [yashgirigauswami399@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=yashgirigauswami399@gmail.com)
+- Advanced Flutter Development
+- REST API Integration
+- Login and Registration Authentication
+- Firebase and Cloud Firestore
+- Clean Architecture
+- Data Structures and Algorithms
 
 ---
 
-<div align="center">
+## 🤝 Connect With Me
 
-![Profile Views](https://komarev.com/ghpvc/?username=yashgoswami3251-wq&style=flat-square&color=0A66C2)
+- [LinkedIn](https://www.linkedin.com/in/yashgiri-goswami-401738388)
+- [GitHub](https://github.com/yashgoswami3251-wq)
+- [Portfolio](https://yashgiri-portfolio.netlify.app/)
+- [Email](mailto:yashgirigauswami399@gmail.com)
 
-**Building skills. Developing applications. Growing as a developer.**
+---
 
-</div>
+![Profile Views](https://komarev.com/ghpvc/?username=yashgoswami3251-wq&color=blue)
+
+**Learning Every Day | Building Projects | Growing as a Flutter Developer 🚀**
